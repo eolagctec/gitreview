@@ -98,4 +98,4 @@ Se você usa URL individual por condomínio:
 
 REQUISITO
 ---------
-PHP com PDO_MYSQL e cURL habilitados.
+PHP com PDO_MYSQL e cURL habilitados.]]]]asdd
